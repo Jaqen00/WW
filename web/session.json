@@ -23,5 +23,11 @@
     "id": "0bc11b96fa7d42bab832f884481d810e",
     "size": 364088,
     "chunks": 1
+  },
+  "photoNotes": {
+    "id": "df8b17628ee942be87b0c43541e9785d",
+    "size": 64739,
+    "chunks": 1,
+    "sha256": "7cbc8371d33a7b4b3002e3afb2834380f1365d644a8fa5e7581663c9facfee27"
   }
 }
