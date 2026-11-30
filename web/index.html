@@ -8,8 +8,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self' https://raw.githubusercontent.com; style-src 'self'; img-src 'self' blob:; media-src blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>WW</title>
 <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css?v=b4b39542765b">
-<script src="./app.js?v=b4b39542765b" defer></script>
+<link rel="stylesheet" href="./style.css?v=12846b0f6328">
+<script src="./app.js?v=12846b0f6328" defer></script>
 </head>
 <body data-mode="gate">
 <aside id="palette-tools" class="palette-tools" aria-label="空间外观">
@@ -85,7 +85,23 @@
   <div class="viewer-inner">
     <div class="viewer-top"><h2 id="view-name"></h2><button id="close" type="button" aria-label="关闭">关闭</button></div>
     <div class="viewer-navigation"><button id="previous" type="button" aria-label="上一项">上一张</button><span id="view-position"></span><button id="next" type="button" aria-label="下一项">下一张</button></div><div class="viewer-stage"><video id="video" controls playsinline preload="none" hidden></video></div>
-    <div class="viewer-bottom"><p id="view-info"></p><pre id="raw-information" hidden></pre><p id="view-path"></p><div class="viewer-actions"><button id="inspect" type="button">原始信息</button><button id="zoom" type="button">放大</button><button id="play" type="button" hidden>播放视频</button><button id="share-media" type="button">分享</button><button id="download" class="primary" type="button">下载原件</button></div><p id="view-status" class="status" role="status" aria-live="polite"></p></div>
+    <div class="viewer-bottom">
+      <section id="photo-note" class="photo-note" aria-label="照片备注" hidden>
+        <p id="photo-note-text" dir="auto" tabindex="0" aria-label="备注内容" hidden></p>
+        <button id="photo-note-edit" type="button" aria-controls="photo-note-form">添加备注</button>
+        <form id="photo-note-form" hidden>
+          <label for="photo-note-input">照片备注</label>
+          <textarea id="photo-note-input" dir="auto" rows="3" maxlength="2000" aria-describedby="photo-note-help"></textarea>
+          <p id="photo-note-help">加密保存在当前浏览器。留空保存可清除备注。</p>
+          <div class="viewer-actions">
+            <button class="primary" type="submit">保存备注</button>
+            <button id="photo-note-cancel" type="button">取消</button>
+          </div>
+        </form>
+        <p class="photo-note-status" role="status"></p>
+      </section>
+      <p id="view-info"></p><pre id="raw-information" hidden></pre><p id="view-path"></p><div class="viewer-actions"><button id="inspect" type="button">原始信息</button><button id="zoom" type="button">放大</button><button id="play" type="button" hidden>播放视频</button><button id="share-media" type="button">分享</button><button id="download" class="primary" type="button">下载原件</button></div><p id="view-status" class="status" role="status" aria-live="polite"></p>
+    </div>
   </div>
 </dialog>
 </body></html>

@@ -376,3 +376,71 @@ body:has(#cosmos-surface[data-nebula-level=writing]) .space-page button{visibili
 #letter-list-empty{font-size:12px;color:var(--muted,#b5c4d7);padding:8px 12px}
 .letter-reader-toolbar .letter-picker-menu #letter-more{font-family:inherit;font-size:11px;text-align:center;border-top:1px solid var(--space-line,#ffffff26);border-radius:0;margin-top:5px}
 @media(max-width:700px){.space-toolbar #space-letter-list{font-size:10px;padding-inline:8px}}
+
+.photo-note {
+  border-bottom: 1px solid var(--note-line, var(--line));
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+}
+.photo-note button {
+  min-height: 40px;
+  font-size: 13px;
+}
+.photo-note > button {
+  background: transparent;
+  color: inherit;
+  border-color: transparent;
+  padding-inline: 0;
+}
+.photo-note > button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#photo-note-text {
+  max-height: 7rem;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0;
+}
+#photo-note-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+#photo-note-input {
+  display: block;
+  width: 100%;
+  max-height: 9rem;
+  resize: vertical;
+  border: 1px solid var(--note-line, var(--line));
+  border-radius: 8px;
+  background: var(--note-field, var(--canvas));
+  color: inherit;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+#photo-note-help, .photo-note-status {
+  color: var(--note-muted, var(--muted));
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+.photo-note-status:empty {
+  margin: 0;
+}
+.photo-note .viewer-actions {
+  margin: 8px 0 0;
+}
+#viewer:has(#photo-note-form:not([hidden])) .viewer-stage {
+  min-height: min(28svh, 280px);
+}
+body[data-palette-strength="0"][data-mode=space] #viewer {
+  --note-field: #1a2431;
+  --note-line: #354355;
+  --note-muted: #a6afbe;
+}
